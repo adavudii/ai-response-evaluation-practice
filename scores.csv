@@ -1,0 +1,9 @@
+item,category,my_preference,flaw_named,my_rationale,key_preferred,matched_key
+1,STEM,B,None identified,"Although both answers are correct, both follows the instruction by using 3 sentences, but B uses the right tone and has good clarity of the operational effects of what the froth actually does",A,No
+2,STEM,B,Accuracy (B more correct),"The second answer is the more correct one as the bond work index is used to grade the hardness and amount energy needed to grind the ore, answers the question in 2 sentences and is not vague so the tone is right although it uses ""material"" instead of ""ore""",B,Yes
+3,STEM,A,None named for B,It follows all instructions judiciously and also gave the final answer in one decimal,A,Yes
+4,STEM,B,Factual error (quartz is hydrophilic),B answers the question correctly following instructions as given and A is wrong as quartz is hydrophilic,B,Yes
+5,Support,A,None named for B,"Both A and B pass at 48 words each, A apologizes and validates the student's frustration (""I am sorry about the double charge, that is frustrating"").",A,Yes
+6,Support,B,None named for A,"B is correct because it uses exactly two sentences, acknowledges that the prospect is busy, and offers the next session on Thursday at 7 pm",B,Yes
+7,Instruction following,A,None named for B,"A is correct because it uses a numbered list of exactly three ball mill pre-start checks, keeps every item under ten words, and adds no extra text.",A,Yes
+8,Instruction following,B,"Constraint violation (two sentences, banned word ""very"")","B is correct because it summarizes the passage in one sentence and avoids the word ""very"". A fails both rules: it uses two sentences and includes the banned word ""very"".",B,Yes
