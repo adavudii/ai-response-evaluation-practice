@@ -1,3 +1,5 @@
+**Also see:** [AI Response Evaluation Practice](https://github.com/adavudii/ai-response-evaluation-practice), where I scored 8 AI response pairs against a written rubric and checked my judgments against an answer key (7 of 8 matched, with the miss analysed).
+
 # Reflections
 
 ## Agreement with the key
